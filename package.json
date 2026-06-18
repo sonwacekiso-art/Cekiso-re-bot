@@ -1,0 +1,17 @@
+{
+  "name": "cekiso-financial-academy-bot",
+  "version": "1.0.0",
+  "description": "RE5 study tutor Telegram bot for Cekiso Financial Academy",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.66.0",
+    "@anthropic-ai/sdk": "^0.32.1",
+    "dotenv": "^16.4.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
